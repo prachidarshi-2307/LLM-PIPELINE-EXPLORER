@@ -4,6 +4,8 @@ An interactive, single-file teaching web page that walks through the first two s
 
 Built with plain HTML, CSS, and JavaScript in a single [`index.html`](index.html) file — no `npm`, no frameworks, no TypeScript, no backend, and no API keys.
 
+**Live Demo:** https://llm-pipeline-explorer.netlify.app/
+
 ## Features
 
 ### Part 1: Tokenizer
